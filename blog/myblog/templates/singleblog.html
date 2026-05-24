@@ -1,0 +1,40 @@
+{% load static %}
+       
+        <!-- Blog Post -->
+        <div class="blog-post-container">
+            <!-- Blog Header -->
+            <div class="blog-header">
+                <h1 class="blog-title">{{ blogpost.title }}</h1>
+                <div class="blog-meta">
+                    <span><i class="fas fa-calendar"></i> {{ blogpost.created_at|date:"F d, Y" }}</span>
+                    <span><i class="fas fa-clock"></i> {{ blogpost.updated_at|date:"F d, Y" }}</span>
+                </div>
+            </div>
+            
+            <!-- Blog Image -->
+            {% if blogpost.image %}
+            <div class="blog-image-container">
+                <img src="{{ blogpost.image.url }}" alt="{{ blogpost.title }}" class="blog-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="no-image-placeholder" style="display: none;">
+                    <i class="fas fa-image"></i>
+                    <h4>Image Not Found</h4>
+                    <p>The image file could not be loaded.</p>
+                </div>
+            </div>
+            {% else %}
+            <div class="blog-image-container">
+                <div class="no-image-placeholder">
+                    <i class="fas fa-image"></i>
+                    <h4>No Image Available</h4>
+                    <p>This blog post doesn't have an associated image.</p>
+                </div>
+            </div>
+            {% endif %}
+            
+            <!-- Blog Content -->
+            <div class="blog-content">
+                {{ blogpost.content|linebreaks }}
+            </div>
+        </div>
+    </div>
+</div>

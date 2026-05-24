@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% load static %}
+{% block navbar %}
+{% include "navbar.html" %}
+{% endblock %}
+{% block main_content %}
+{% load crispy_forms_tags %}
+
+
+<div class="container mt-5">
+    <h2>Edit Blog Post</h2>
+    <form  method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form|crispy }}
+        <button type="submit" class="btn btn-primary">Update</button>
+        <a href="{% url 'admin_dashboard' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+{% endblock %}

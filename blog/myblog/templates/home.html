@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block main_content %}
+
+
+{% include "navbar.html" %}
+<!-- Main Content -->
+<div class="main-content">
+    <div class="container">
+        <div class="header">
+            <h1>BLOG</h1>
+        </div>
+        <div class="content">
+            <div class="sidebar">
+                <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Sidebar Image 1">
+            </div>
+            <div class="main">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Main Image">
+                <div class="overlay">I think it is interesting</div>
+            </div>
+            <div class="sidebar">
+                <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Sidebar Image 2">
+            </div>
+            <div class="sidebar-text">
+                <h3>Welcome to this Lifestyle Blog</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            <div class="sidebar">
+                <img src="https://via.placeholder.com/300x200" alt="Placeholder Image 1">
+            </div>
+            <div class="sidebar">
+                <img src="https://via.placeholder.com/300x200" alt="Placeholder Image 2">
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

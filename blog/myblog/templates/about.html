@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block main_content %}
+{% include "navbar.html" %}
+<!-- Main Content -->
+<div class="main-content">
+    <div class="container">
+        <div class="header">
+            <h1>About Us</h1>
+            <div class="image-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Walmart_store_in_Alabama.jpg/1280px-Walmart_store_in_Alabama.jpg" alt="Walmart Store">
+            </div>
+        </div>
+        <div class="main">
+            <p>What started as a single discount store and the simple idea of selling more for less has grown over the last <span class="highlight">50 years</span> into the largest retailer in the world. Each week, nearly <span class="highlight">265 million</span> customers and members visit approximately <span class="highlight">11,500 stores</span> under <span class="highlight">56 banners</span> in <span class="highlight">27 countries</span> and eCommerce websites. With fiscal year 2025 revenue of <span class="highlight">$611 billion</span>, Walmart employs <span class="highlight">2.2 million associates</span> worldwide. It's our commitment to making a difference for our customers and communities around the world.</p>
+        </div>
+        <div class="aside">
+            <h2>Our Business</h2>
+            <p>Learn more in our <span class="highlight">annual report</span> and explore our <span class="highlight">history</span>.</p>
+            <h2>Location Facts</h2>
+            <p>Discover where we operate and our <span class="highlight">global reach</span>.</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

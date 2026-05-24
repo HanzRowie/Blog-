@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/singleblogpost.css' %}">
+{% endblock %}
+{% block navbar %}
+{% include "navbar.html" %}
+{% endblock %}
+
+{% block main_content %}
+
+
+<!-- Main Content -->
+
+<div class="main-content">
+    <div class="container">
+        <!-- Back Button -->
+        <a href="{% url 'user_dashboard' %}" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Blog
+        </a>
+   {% include "singleblog.html" %}
+
+{% endblock %}

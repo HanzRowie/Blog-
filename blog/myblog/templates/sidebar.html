@@ -1,0 +1,67 @@
+{% load static %}
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <div class="sidebar-header">
+        <h4><i class="fas fa-blog"></i> MyBlog Admin</h4>
+    </div>
+    
+    <div class="admin-info">
+        <div class="admin-avatar">
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="admin-details">
+            <h6>{{ admin_user.username }}</h6>
+            <small>Administrator</small>
+        </div>
+    </div>
+    
+    <div class="sidebar-menu">
+        <a href="{% url 'admin_dashboard' %}" class="menu-item active">
+            <i class="fas fa-tachometer-alt"></i>
+            Dashboard
+        </a>
+        
+        <div class="dropdown">
+            <a class="menu-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                <i class="fas fa-file-alt"></i>
+                Blog Posts
+            </a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="{% url 'addblogpost' %}">
+                    <i class="fas fa-plus"></i> Add New Post
+                </a></li>
+               
+                <li><a class="dropdown-item" href="{% url 'viewblogpost' %}">
+                    <i class="fas fa-list"></i> View All Posts
+                </a></li>
+            </ul>
+        </div>
+        
+        
+        <a href="{% url 'home' %}" class="menu-item">
+            <i class="fas fa-home"></i>
+            Home Page
+        </a>
+        
+        <div style="margin-top: 50px;">
+            <form action="{% url 'logout' %}" method="post" style="margin: 0;">
+                {% csrf_token %}
+                <button type="submit" class="menu-item" style="width: 100%; border: none; background: none;">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Logout
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
